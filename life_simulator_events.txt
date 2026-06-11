@@ -1,16 +1,16 @@
 Life Monte Carlo Simulator — Full Event Log
-Alex · Age 30 → 80
+Alex · Age 34 → 84
 
 WORST 1% — "The Storm Years"
 ========================================================================
-  SCENARIO: WORST 1%  (composite score 54/100 · ~0th pct)
+  SCENARIO: WORST 1%  (composite score 55/100 · ~0th pct)
 ========================================================================
-  Snapshot at age 80
+  Snapshot at age 84
 
   ROMANTIC
-    Status      : Remarried
+    Status      : In a new relationship
     Children    : 0
-    Avg score   : 17/100
+    Avg score   : 12/100
 
   INTELLECTUAL
     Mandarin    : HSK 6  (final: 6.00/6)
@@ -19,35 +19,73 @@ WORST 1% — "The Storm Years"
     Avg score   : 93/100
 
   FINANCIAL
-    Net worth   : £6.40M
-    Income      : £4.79M / yr
+    Net worth   : £52.41M
+    Income      : £69.89M / yr
     Fin. free   : Yes
-    Avg score   : 52/100
+    Avg score   : 59/100
 
   KEY LIFE EVENTS
-    • Achieved HSK 2  (age 32)
-    • Achieved HSK 3  (age 34)
-    • Founded AI company  (age 34)
-    • Relocated to Asia (SG / HK / TW)  (age 35)
-    • Achieved HSK 4  (age 36)
-    • Achieved HSK 5  (age 37)
-    • Achieved HSK 6  (age 39)
-    • Long-distance strain → split with Mădălina  (age 56)
-    • Married new partner  (age 59)
-    • AI company breakout year  (×2.1)  (age 76)
-    • Achieved financial freedom  (age 78)
+    • Achieved HSK 2  (age 36)
+    • Achieved HSK 3  (age 37)
+    • Achieved HSK 4  (age 38)
+    • Founded AI company  (age 39)
+    • Achieved HSK 5  (age 42)
+    • Relocated to Asia (SG / HK / TW)  (age 42)
+    • Achieved HSK 6  (age 44)
+    • Long-distance strain → split with Mădălina  (age 45)
+    • Married new partner  (age 55)
+    • Health / crisis setback  (age 72)
+    • AI company breakout year  (×2.5)  (age 73)
+    • Achieved financial freedom  (age 75)
 
 
 AVERAGE  I — "The Slow Climb"
 ========================================================================
   SCENARIO: AVERAGE  I  (composite score 67/100 · ~21th pct)
 ========================================================================
-  Snapshot at age 80
+  Snapshot at age 84
 
   ROMANTIC
-    Status      : In a new relationship
-    Children    : 1
-    Avg score   : 34/100
+    Status      : Single
+    Children    : 0
+    Avg score   : 50/100
+
+  INTELLECTUAL
+    Mandarin    : HSK 6  (final: 6.00/6)
+    AI skill    : 100%
+    Relocated   : Yes
+    Avg score   : 93/100
+
+  FINANCIAL
+    Net worth   : £1.13M
+    Income      : £347k / yr
+    Fin. free   : No
+    Avg score   : 56/100
+
+  KEY LIFE EVENTS
+    • Long-distance strain → split with Mădălina  (age 35)
+    • Achieved HSK 2  (age 36)
+    • Married new partner  (age 38)
+    • Achieved HSK 3  (age 38)
+    • Achieved HSK 4  (age 40)
+    • Founded AI company  (age 40)
+    • Relocated to Asia (SG / HK / TW)  (age 40)
+    • Achieved HSK 5  (age 42)
+    • Achieved HSK 6  (age 43)
+    • AI company breakout year  (×2.5)  (age 65)
+    • AI company breakout year  (×2.2)  (age 71)
+
+
+AVERAGE II — "The Steady Path"
+========================================================================
+  SCENARIO: AVERAGE II  (composite score 73/100 · ~41th pct)
+========================================================================
+  Snapshot at age 84
+
+  ROMANTIC
+    Status      : Remarried
+    Children    : 0
+    Avg score   : 57/100
 
   INTELLECTUAL
     Mandarin    : HSK 6  (final: 6.00/6)
@@ -56,74 +94,36 @@ AVERAGE  I — "The Slow Climb"
     Avg score   : 94/100
 
   FINANCIAL
-    Net worth   : £44.93M
-    Income      : £12.49M / yr
+    Net worth   : £1.97M
+    Income      : £376k / yr
     Fin. free   : Yes
-    Avg score   : 75/100
+    Avg score   : 66/100
 
   KEY LIFE EVENTS
-    • Health / crisis setback  (age 31)
-    • Achieved HSK 2  (age 32)
-    • Long-distance strain → split with Mădălina  (age 34)
-    • Achieved HSK 3  (age 34)
-    • Relocated to Asia (SG / HK / TW)  (age 35)
-    • Married new partner  (age 36)
-    • Achieved HSK 4  (age 36)
-    • Achieved HSK 5  (age 37)
-    • Achieved HSK 6  (age 38)
-    • Founded AI company  (age 38)
-    • Child #1 born  (age 43)
-    • Achieved financial freedom  (age 48)
-
-
-AVERAGE II — "The Steady Path"
-========================================================================
-  SCENARIO: AVERAGE II  (composite score 73/100 · ~41th pct)
-========================================================================
-  Snapshot at age 80
-
-  ROMANTIC
-    Status      : In a new relationship
-    Children    : 0
-    Avg score   : 70/100
-
-  INTELLECTUAL
-    Mandarin    : HSK 6  (final: 6.00/6)
-    AI skill    : 100%
-    Relocated   : Yes
-    Avg score   : 93/100
-
-  FINANCIAL
-    Net worth   : £2.52M
-    Income      : £18k / yr
-    Fin. free   : No
-    Avg score   : 53/100
-
-  KEY LIFE EVENTS
-    • Proposed to Mădălina  (age 32)
-    • Achieved HSK 2  (age 32)
-    • Married Mădălina  (age 33)
-    • Achieved HSK 3  (age 33)
-    • Beautiful chapter with Mădălina  (age 34)
-    • Achieved HSK 4  (age 35)
-    • Founded AI company  (age 37)
-    • Relocated to Asia (SG / HK / TW)  (age 37)
-    • Achieved HSK 5  (age 38)
-    • Achieved HSK 6  (age 39)
-    • Beautiful chapter with Mădălina  (age 40)
-    • AI company breakout year  (×2.7)  (age 51)
+    • Achieved HSK 2  (age 36)
+    • Long-distance strain → split with Mădălina  (age 37)
+    • Achieved HSK 3  (age 37)
+    • Achieved HSK 4  (age 39)
+    • Achieved HSK 5  (age 41)
+    • Relocated to Asia (SG / HK / TW)  (age 42)
+    • Achieved HSK 6  (age 44)
+    • Married new partner  (age 45)
+    • Founded AI company  (age 47)
+    • Health / crisis setback  (age 63)
+    • AI company breakout year  (×2.1)  (age 67)
+    • Achieved financial freedom  (age 78)
 
 
 AVERAGE III — "The Grower"
 ========================================================================
-  SCENARIO: AVERAGE III  (composite score 78/100 · ~61th pct)
+  SCENARIO: AVERAGE III  (composite score 77/100 · ~61th pct)
 ========================================================================
-  Snapshot at age 80
+  Snapshot at age 84
 
   ROMANTIC
-    Status      : In a new relationship
+    Status      : Remarried
     Children    : 0
-    Avg score   : 57/100
+    Avg score   : 61/100
 
   INTELLECTUAL
     Mandarin    : HSK 6  (final: 6.00/6)
@@ -132,36 +132,36 @@ AVERAGE III — "The Grower"
     Avg score   : 93/100
 
   FINANCIAL
-    Net worth   : £28.38M
-    Income      : £123k / yr
+    Net worth   : £33.93M
+    Income      : £20.67M / yr
     Fin. free   : Yes
-    Avg score   : 84/100
+    Avg score   : 77/100
 
   KEY LIFE EVENTS
-    • Proposed to Mădălina  (age 32)
-    • Achieved HSK 2  (age 32)
-    • Married Mădălina  (age 33)
-    • Achieved HSK 3  (age 33)
-    • Relocated to Asia (SG / HK / TW)  (age 34)
-    • Health / crisis setback  (age 34)
-    • Achieved HSK 4  (age 35)
-    • Achieved HSK 5  (age 36)
-    • Founded AI company  (age 36)
-    • AI company breakout year  (×3.2)  (age 36)
-    • Achieved HSK 6  (age 38)
-    • Beautiful chapter with Mădălina  (age 40)
+    • Achieved HSK 2  (age 36)
+    • Proposed to Mădălina  (age 37)
+    • Married Mădălina  (age 38)
+    • Achieved HSK 3  (age 38)
+    • Achieved HSK 4  (age 40)
+    • Divorced Mădălina  (age 41)
+    • Achieved HSK 5  (age 42)
+    • Achieved HSK 6  (age 46)
+    • Founded AI company  (age 46)
+    • Married new partner  (age 47)
+    • Relocated to Asia (SG / HK / TW)  (age 55)
+    • Achieved financial freedom  (age 64)
 
 
 AVERAGE IV — "The Flourishing"
 ========================================================================
-  SCENARIO: AVERAGE IV  (composite score 81/100 · ~77th pct)
+  SCENARIO: AVERAGE IV  (composite score 80/100 · ~77th pct)
 ========================================================================
-  Snapshot at age 80
+  Snapshot at age 84
 
   ROMANTIC
-    Status      : In a new relationship
-    Children    : 1
-    Avg score   : 70/100
+    Status      : Married to Mădălina
+    Children    : 0
+    Avg score   : 73/100
 
   INTELLECTUAL
     Mandarin    : HSK 6  (final: 6.00/6)
@@ -170,61 +170,61 @@ AVERAGE IV — "The Flourishing"
     Avg score   : 93/100
 
   FINANCIAL
-    Net worth   : £67.92M
-    Income      : £18k / yr
+    Net worth   : £111.33M
+    Income      : £141.69M / yr
     Fin. free   : Yes
-    Avg score   : 80/100
+    Avg score   : 73/100
 
   KEY LIFE EVENTS
-    • Proposed to Mădălina  (age 32)
-    • Achieved HSK 2  (age 32)
-    • Married Mădălina  (age 33)
-    • Child #1 born  (age 34)
-    • Achieved HSK 3  (age 34)
-    • Achieved HSK 4  (age 35)
-    • Relocated to Asia (SG / HK / TW)  (age 35)
-    • Beautiful chapter with Mădălina  (age 36)
-    • Achieved HSK 5  (age 37)
-    • Founded AI company  (age 38)
-    • Achieved HSK 6  (age 39)
-    • AI company breakout year  (×2.3)  (age 39)
+    • Achieved HSK 2  (age 36)
+    • Proposed to Mădălina  (age 37)
+    • Achieved HSK 3  (age 38)
+    • Married Mădălina  (age 39)
+    • Achieved HSK 4  (age 39)
+    • Beautiful chapter with Mădălina  (age 40)
+    • Achieved HSK 5  (age 42)
+    • Founded AI company  (age 42)
+    • Relocated to Asia (SG / HK / TW)  (age 42)
+    • Achieved HSK 6  (age 44)
+    • AI company breakout year  (×2.1)  (age 52)
+    • Beautiful chapter with Mădălina  (age 58)
 
 
 BEST 1% — "The Convergence"
 ========================================================================
-  SCENARIO: BEST 1%  (composite score 88/100 · ~99th pct)
+  SCENARIO: BEST 1%  (composite score 87/100 · ~99th pct)
 ========================================================================
-  Snapshot at age 80
+  Snapshot at age 84
 
   ROMANTIC
     Status      : Married to Mădălina
-    Children    : 2
-    Avg score   : 86/100
+    Children    : 1
+    Avg score   : 79/100
 
   INTELLECTUAL
     Mandarin    : HSK 6  (final: 6.00/6)
     AI skill    : 100%
     Relocated   : Yes
-    Avg score   : 93/100
+    Avg score   : 92/100
 
   FINANCIAL
-    Net worth   : £478.96M
-    Income      : £42.96M / yr
+    Net worth   : £1267.96M
+    Income      : £653.96M / yr
     Fin. free   : Yes
-    Avg score   : 86/100
+    Avg score   : 90/100
 
   KEY LIFE EVENTS
-    • Proposed to Mădălina  (age 32)
-    • Achieved HSK 2  (age 32)
-    • Married Mădălina  (age 33)
-    • Achieved HSK 3  (age 34)
-    • Achieved HSK 4  (age 36)
-    • Achieved HSK 5  (age 37)
-    • Child #1 born  (age 38)
-    • Child #2 born  (age 39)
-    • Achieved HSK 6  (age 40)
-    • Founded AI company  (age 42)
-    • Beautiful chapter with Mădălina  (age 47)
-    • Relocated to Asia (SG / HK / TW)  (age 47)
+    • Achieved HSK 2  (age 36)
+    • Proposed to Mădălina  (age 37)
+    • Achieved HSK 3  (age 38)
+    • Married Mădălina  (age 39)
+    • Founded AI company  (age 39)
+    • Achieved HSK 4  (age 40)
+    • Child #1 born  (age 41)
+    • Achieved HSK 5  (age 43)
+    • Relocated to Asia (SG / HK / TW)  (age 44)
+    • Achieved HSK 6  (age 46)
+    • Achieved financial freedom  (age 46)
+    • AI company breakout year  (×2.2)  (age 49)
 
 

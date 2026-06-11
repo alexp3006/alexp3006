@@ -26,7 +26,7 @@ import textwrap, sys, time
 # ──────────────────────────────────────────────────────────────────────────────
 PROFILE = {
     "name":            "Alex",
-    "age_now":         30,           # estimated
+    "age_now":         34,
     "partner":         "Mădălina",
     "partner_context": "long-distance; she said visiting more often is enough",
     # Intellectual baseline
